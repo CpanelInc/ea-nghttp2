@@ -3,7 +3,7 @@
 
 Summary: Meta-package that only requires libnghttp2
 Name: ea-nghttp2
-Version: 1.71.0
+Version: 1.72.0
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4544 for more details
 %define release_prefix 1
 Release: %{release_prefix}%{?dist}.cpanel
@@ -119,6 +119,9 @@ make %{?_smp_mflags} check
 %doc README.rst
 
 %changelog
+* Mon Dec 21 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 1.72.0-1
+- EA-13716: Update ea-nghttp2 from v1.71.0 to v1.72.0
+
 * Thu Nov 05 2026 Cory McIntire <cory.mcintire@webpros.com> - 1.71.0-1
 - EA-13637: Update ea-nghttp2 from v1.70.0 to v1.71.0
 
